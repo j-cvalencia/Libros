@@ -1,0 +1,452 @@
+[
+  {
+    "imagen": "https://www.rae.es/sites/default/files/portada_cien_anos_de_soledad_0.jpg",
+    "categoría": "Novela",
+    "nombre": "Cien años de soledad",
+    "autor": "Gabriel García Márquez",
+    "anio_de_lanzamiento": 1967,
+    "descripción": "Saga familiar que narra la historia de varias generaciones de la familia Buendía en el pueblo ficticio de Macondo.",
+    "pdf": "https://www.moises.org.co/libros/cien_soledad.pdf"
+  },
+  {
+    "imagen": "https://es.web.img2.acsta.net/c_310_420/medias/nmedia/18/89/67/45/20061512.jpg",
+    "categoría": "Fantasía",
+    "nombre": "El señor de los anillos: La comunidad del anillo",
+    "autor": "J.R.R. Tolkien",
+    "anio_de_lanzamiento": 1954,
+    "descripción": "Un grupo de héroes emprende un viaje para destruir un anillo poderoso que amenaza la Tierra Media.",
+    "pdf": "https://web.seducoahuila.gob.mx/biblioweb/upload/J.R.R.%20Tolkien%20La%20Comunidad%20del%20anillo%20I.pdf"
+  },
+  {
+    "imagen": "https://images.cdn2.buscalibre.com/fit-in/360x360/0d/73/0d739e6e0e837d7637f97f9aad3639b4.jpg",
+    "categoría": "Ciencia ficción",
+    "nombre": "Dune",
+    "autor": "Frank Herbert",
+    "anio_de_lanzamiento": 1965,
+    "descripción": "En un futuro lejano, la lucha por el control del planeta desértico Arrakis se convierte en una batalla por el destino de la galaxia.",
+    "pdf": "https://elretratodelalectura.wordpress.com/wp-content/uploads/2014/11/i-dune-de-frank-herbert-r1-3.pdf"
+  },
+  {
+    "imagen": "https://images.cdn3.buscalibre.com/fit-in/360x360/d2/74/d2745514f8ea4de663d5c8c659a162b2.jpg",
+    "categoría": "Misterio",
+    "nombre": "El código Da Vinci",
+    "autor": "Dan Brown",
+    "anio_de_lanzamiento": 2003,
+    "descripción": "Un profesor de simbología y una criptógrafa descifran pistas ocultas en obras de arte para resolver un asesinato y un antiguo secreto.",
+    "pdf": "https://mercaba.org/SANLUIS/ALiteratura/Literatura%20contempor%C3%A1nea/Brown,%20Dan/El%20C%C3%B3digo%20Da%20Vinci.pdf"
+  },
+  {
+    "imagen": "https://www.planetadelibros.com.co/usuaris/libros/fotos/383/original/portada_orgullo-y-prejuicio_jane-austen_202308011307.jpg",
+    "categoría": "Clásico",
+    "nombre": "Orgullo y prejuicio",
+    "autor": "Jane Austen",
+    "anio_de_lanzamiento": 1813,
+    "descripción": "Una historia de amor y malentendidos en la Inglaterra rural del siglo XIX.",
+    "pdf": "https://web.seducoahuila.gob.mx/biblioweb/upload/orgullo_y_prejuicio.pdf"
+  },
+  {
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_Great_Gatsby_Cover_1925_Retouched.jpg",
+    "categoría": "Drama",
+    "nombre": "El gran Gatsby",
+    "autor": "F. Scott Fitzgerald",
+    "anio_de_lanzamiento": 1925,
+    "descripción": "La vida lujosa y trágica de Jay Gatsby durante la era del jazz en Estados Unidos.",
+    "pdf": "https://www.imprentanacional.go.cr/editorialdigital/libros/literatura%20universal/el_gran_gatsby_edincr.pdf"
+  },
+  {
+    "imagen": "https://images.cdn2.buscalibre.com/fit-in/360x360/61/32/61328f4133cbc217435c385c1eaefd74.jpg",
+    "categoría": "Ficción histórica",
+    "nombre": "Los pilares de la tierra",
+    "autor": "Ken Follett",
+    "anio_de_lanzamiento": 1989,
+    "descripción": "Una saga medieval que gira en torno a la construcción de una catedral en la ciudad ficticia de Kingsbridge.",
+    "pdf": "https://cdn.bookey.app/files/pdf/book/es/los-pilares-de-la-tierra.pdf"
+  },
+  {
+    "imagen": "https://images.cdn3.buscalibre.com/fit-in/360x360/ce/e6/cee6ef96dad70d3f599b953f0e50afc7.jpg",
+    "categoría": "Fantasía",
+    "nombre": "Harry Potter y la piedra filosofal",
+    "autor": "J.K. Rowling",
+    "anio_de_lanzamiento": 1997,
+    "descripción": "La historia de un joven mago que descubre sus poderes y enfrenta a un oscuro enemigo.",
+    "pdf": "https://biblioteca-digital.universidadcolumbia.edu.mx/acervo/LITERATURA/Harry_Potter_y_la_Piedra_Filosofal-J_K_Rowling.pdf"
+  },
+  {
+    "imagen": "https://images.cdn1.buscalibre.com/fit-in/360x360/c8/e8/c8e8567ca80b4bb032e5390c7e1b012d.jpg",
+    "categoría": "Terror",
+    "nombre": "It",
+    "autor": "Stephen King",
+    "anio_de_lanzamiento": 1986,
+    "descripción": "Un grupo de amigos se enfrenta a una entidad maligna que adopta la forma de un payaso.",
+    "pdf": "https://www.colonialtours.com/ebook/ebooks/It%20-%20Stephen%20King.pdf"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1N-dij7zhkYMjqVqQZK_JaQIj6bUNhF6b5w&s",
+    "categoría": "Aventura",
+    "nombre": "La isla del tesoro",
+    "autor": "Robert Louis Stevenson",
+    "anio_de_lanzamiento": 1883,
+    "descripción": "La travesía de un joven que busca un tesoro escondido en una isla llena de peligros.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Robert%20Louis%20Stevenson%20La%20isla%20del%20tesoro.pdf"
+  },
+  {
+    "imagen": "https://m.media-amazon.com/images/I/61kjuGfZyML.jpg",
+    "categoría": "Ciencia ficción",
+    "nombre": "1984",
+    "autor": "George Orwell",
+    "anio_de_lanzamiento": 1949,
+    "descripción": "Una distopía sobre un régimen totalitario que controla cada aspecto de la vida de sus ciudadanos.",
+    "pdf": "https://www.philosophia.cl/biblioteca/orwell/1984.pdf"
+  },
+  {
+    "imagen": "https://images.cdn3.buscalibre.com/fit-in/360x360/f2/67/f267cdd7d83a8b08394786f07f950ea1.jpg",
+    "categoría": "Romance",
+    "nombre": "Bajo la misma estrella",
+    "autor": "John Green",
+    "anio_de_lanzamiento": 2012,
+    "descripción": "Una emotiva historia de amor entre dos adolescentes con enfermedades graves.",
+    "pdf":"https://www.afanion.org/wp-content/uploads/Bajo-la-misma-Estrella.pdf"
+  },
+  {
+    "imagen": "https://www.planetadelibros.com/usuaris/libros/fotos/201/original/portada_asesinato-en-el-orient-express_agatha-christie_201505291004.jpg",
+    "categoría": "Misterio",
+    "nombre": "Asesinato en el Orient Express",
+    "autor": "Agatha Christie",
+    "anio_de_lanzamiento": 1934,
+    "descripción": "El detective Hércules Poirot investiga un asesinato ocurrido en un tren de lujo.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Agatha%20Christie%20%20%20Asesinato%20en%20el%20%20Orient%20Express.pdf"
+  },
+  {
+    "imagen": "https://images.cdn3.buscalibre.com/fit-in/360x360/1b/d7/1bd7b432c94ccdcf816c917d8abe8e83.jpg",
+    "categoría": "Clásico",
+    "nombre": "Matar a un ruiseñor",
+    "autor": "Harper Lee",
+    "anio_de_lanzamiento": 1960,
+    "descripción": "Una niña narra la lucha de su padre abogado por defender a un hombre acusado injustamente.",
+    "pdf": "https://web.seducoahuila.gob.mx/biblioweb/upload/Harper,%20Lee%20-%20Matar%20Un%20Ruise%C3%B1or.pdf"
+  },
+  {
+    "imagen": "https://www.planetadelibros.com.co/usuaris/libros/fotos/48/original/47856_portada___201609051317.jpg",
+    "categoría": "Ficción histórica",
+    "nombre": "La sombra del viento",
+    "autor": "Carlos Ruiz Zafón",
+    "anio_de_lanzamiento": 2001,
+    "descripción": "Un joven descubre un misterioso libro que lo llevará a desentrañar un oscuro secreto.",
+    "pdf": "https://info-biblioteca.mincyt.gob.ve/wp-content/uploads/2025/06/La-sombra-del-viento-Carlos-Ruiz-Zafon-1.pdf"
+  },
+  {
+    "imagen": "https://images.cdn3.buscalibre.com/fit-in/360x360/df/f6/dff6e1ce324ef328e378029002402afa.jpg",
+    "categoría": "Terror",
+    "nombre": "El resplandor",
+    "autor": "Stephen King",
+    "anio_de_lanzamiento": 1977,
+    "descripción": "Una familia se muda a un hotel aislado donde fuerzas sobrenaturales influyen en la mente del padre.",
+    "pdf": "https://gualeguaychu.gov.ar/apps/dashboard/ftp/biblioteca/45/45.pdf"
+  },
+  {
+    "imagen": "https://www.planetadelibros.com.co/usuaris/libros/fotos/257/original/256663_portada_viaje-al-centro-de-la-tierra_jules-verne_201901091254.jpg",
+    "categoría": "Aventura",
+    "nombre": "Viaje al centro de la Tierra",
+    "autor": "Julio Verne",
+    "anio_de_lanzamiento": 1864,
+    "descripción": "Un profesor y su sobrino emprenden una expedición subterránea hacia el núcleo del planeta.",
+    "pdf": "https://www.argentina.gob.ar/sites/default/files/verne_julio_-_viaje_al_centro_de_la_tierra.pdf"
+  },
+  {
+    "imagen": "https://www.planetadelibros.com.co/usuaris/libros/fotos/314/original/313281_portada_fahrenheit-451_ray-bradbury_201910221243.jpg",
+    "categoría": "Ciencia ficción",
+    "nombre": "Fahrenheit 451",
+    "autor": "Ray Bradbury",
+    "anio_de_lanzamiento": 1953,
+    "descripción": "En una sociedad donde los libros están prohibidos, un bombero comienza a cuestionar su labor.",
+    "pdf": "https://ciudadanoaustral.org/biblioteca/15.-Ray-Bradbury-Fahrenheit-451.pdf"
+  },
+  {
+    "imagen": "https://www.penguinlibros.com/co/6310048/el-amor-en-los-tiempos-del-colera-edicion-ilustrada.jpg",
+    "categoría": "Novela",
+    "nombre": "El amor en los tiempos del cólera",
+    "autor": "Gabriel García Márquez",
+    "anio_de_lanzamiento": 1985,
+    "descripción": "La historia de un amor que sobrevive al paso de los años y las adversidades.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Garcia%20Marquez%20Gabriel%20El%20Amor%20en%20los%20Tiempos%20de%20C%C3%B3lera.pdf"
+  },
+  {
+    "imagen": "https://images.cdn3.buscalibre.com/fit-in/360x360/4b/c1/4bc178cce54f53bf7d013f0772599b68.jpg",
+    "categoría": "Aventura",
+    "nombre": "Robinson Crusoe",
+    "autor": "Daniel Defoe",
+    "anio_de_lanzamiento": 1719,
+    "descripción": "La historia de un náufrago que sobrevive en una isla desierta durante 28 años.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Daniel%20Defoe%20Robinson%20Crusoe.pdf"
+  },
+  {
+    "imagen": "https://images.cdn3.buscalibre.com/fit-in/520x520/1d/c7/1dc7efb8101e02d6196c79c2c2518346.jpg",
+    "categoría": "Clásico",
+    "nombre": "Crimen y castigo",
+    "autor": "Fiódor Dostoyevski",
+    "anio_de_lanzamiento": 1866,
+    "descripción": "Un joven estudiante comete un asesinato y lucha con su conciencia.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Fiodor%20Dostoyevski%20Crimen%20y%20castigo.pdf"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG3e08dJ8TnOr01XlmPndo7QhWvhMxyyky8g&s",
+    "categoría": "Novela",
+    "nombre": "La casa de los espíritus",
+    "autor": "Isabel Allende",
+    "anio_de_lanzamiento": 1982,
+    "descripción": "La saga de la familia Trueba, marcada por amores, tragedias y elementos sobrenaturales.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Isabel%20Allende%20La%20Casa%20de%20los%20Esp%C3%ADritus.pdf"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGY9of3N4BI5oqgFZoLsi4OITnZOGRUsr5cA&s",
+    "categoría": "Fantasía",
+    "nombre": "Las crónicas de Narnia: El león, la bruja y el armario",
+    "autor": "C.S. Lewis",
+    "anio_de_lanzamiento": 1950,
+    "descripción": "Cuatro hermanos descubren un mundo mágico gobernado por un león y una bruja malvada.",
+    "pdf": "https://www.edu.xunta.gal/centros/ceipparadai/system/files/Planetadelibros-KeepReadingEnCasa-El-leon-la-bruja-y-el-armario.pdf"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC65LB8xzskAjPNeX55ieVJypqqGdfPkoiMw&s",
+    "categoría": "Ficción histórica",
+    "nombre": "El nombre de la rosa",
+    "autor": "Umberto Eco",
+    "anio_de_lanzamiento": 1980,
+    "descripción": "Un monje franciscano investiga misteriosos asesinatos en una abadía medieval.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Umberto%20Eco%20El%20Nombre%20de%20la%20Rosa.pdf"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwV_-f0yZLhsFTDZuKPL57wgpYDkd1Lh7CpQ&s",
+    "categoría": "Fantasía",
+    "nombre": "El hobbit",
+    "autor": "J.R.R. Tolkien",
+    "anio_de_lanzamiento": 1937,
+    "descripción": "La aventura de Bilbo Bolsón en busca de un tesoro custodiado por un dragón.",
+    "pdf": "https://web.seducoahuila.gob.mx/biblioweb/upload/J.R.R.%20Tolkien%20-%20El%20Hobbit.pdf"
+  },
+  {
+    "imagen": "https://images.cdn1.buscalibre.com/fit-in/360x360/78/16/7816a9202583cecff9fd100dd3401e58.jpg",
+    "categoría": "Drama",
+    "nombre": "Anna Karénina",
+    "autor": "León Tolstói",
+    "anio_de_lanzamiento": 1877,
+    "descripción": "Una mujer de alta sociedad vive un apasionado y trágico romance.",
+    "pdf": "https://cdn.pruebat.org/recursos/recursos/Ana-Karenina.pdf"
+  },
+  {
+    "imagen": "https://images.cdn1.buscalibre.com/fit-in/360x360/a6/18/a618be10eae5c2a608ec6e22e6917e29.jpg",
+    "categoría": "Clásico",
+    "nombre": "Don Quijote de la Mancha",
+    "autor": "Miguel de Cervantes",
+    "anio_de_lanzamiento": 1605,
+    "descripción": "Las aventuras y desventuras de un hidalgo que se cree caballero andante.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Miguel%20de%20Cervantes%20El%20Ingenioso%20Hidalgo%20Don%20Quijote%20de%20la%20Mancha.pdf"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKrPEpuLN0K8m-modEieBBR793S4Qo8Iem5w&s",
+    "categoría": "Terror",
+    "nombre": "Drácula",
+    "autor": "Bram Stoker",
+    "anio_de_lanzamiento": 1897,
+    "descripción": "La lucha contra un antiguo vampiro que busca expandir su influencia en Londres.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Bram%20Sttoker%20Dracula.pdf"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt1NV1VhQJly7JJLZ5jW5aBqH_c1ea4ONkxg&s",
+    "categoría": "Misterio",
+    "nombre": "La chica del tren",
+    "autor": "Paula Hawkins",
+    "anio_de_lanzamiento": 2015,
+    "descripción": "Una mujer se ve envuelta en una investigación de desaparición que cambiará su vida.",
+    "pdf": "https://sallebello.edu.co/images/La_chica_del_tren_-_Paula_Hawkins.pdf"
+  },
+  {
+    "imagen": "https://images.cdn3.buscalibre.com/fit-in/520x520/1e/bd/1ebdf12d1e1f8f1de83c7fdfe3c2b1a5.jpg",
+    "categoría": "Fantasía",
+    "nombre": "Juego de tronos",
+    "autor": "George R.R. Martin",
+    "anio_de_lanzamiento": 1996,
+    "descripción": "Las luchas de poder y traiciones en los Siete Reinos de Poniente.",
+    "pdf": "https://formarse.com.ar/libros/aventuras-pdf/Juego%20de%20tronos/1.-Juego%20de%20tronos%20-%20George%20R.%20R.%20Martin.pdf"
+  },
+  {
+    "imagen": "https://images.cdn1.buscalibre.com/fit-in/360x360/08/0e/080ea011c406299e0166362d356ccc55.jpg",
+    "categoría": "Drama",
+    "nombre": "El guardián entre el centeno",
+    "autor": "J.D. Salinger",
+    "anio_de_lanzamiento": 1951,
+    "descripción": "La historia de un joven que deambula por Nueva York mientras reflexiona sobre la vida.",
+    "pdf": "https://drive.google.com/file/d/0BwBmdoUzQRQkM0JreThldkdtVHc/view?resourcekey=0-BiX_s_1uws8uEH64Sah3aw"
+  },
+  {
+    "imagen": "https://images.cdn2.buscalibre.com/fit-in/360x360/57/77/577751a0acc49c10b9a6a9b96270dbe6.jpg",
+    "categoría": "Novela",
+    "nombre": "Los miserables",
+    "autor": "Victor Hugo",
+    "anio_de_lanzamiento": 1862,
+    "descripción": "Un expresidiario intenta redimirse mientras es perseguido por un implacable inspector.",
+    "pdf": "https://educacion.seducoahuila.gob.mx/wp-content/uploads/2023/10/16.-Los-Miserables-Victor-Hugo.pdf"
+  },
+  {
+    "imagen": "https://images.cdn2.buscalibre.com/fit-in/360x360/6a/02/6a0287d641d1bb69caddce24b7346c37.jpg",
+    "categoría": "Ciencia ficción",
+    "nombre": "Fundación",
+    "autor": "Isaac Asimov",
+    "anio_de_lanzamiento": 1951,
+    "descripción": "Un matemático predice la caída del Imperio Galáctico y planea salvar el conocimiento humano.",
+    "pdf": "https://www.mercaba.org/SANLUIS/ALiteratura/Literatura%20contempor%C3%A1nea/Asimov,%20Issac/Fundaci%C3%B3n.PDF"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3oVA_KTjoijepv4vZ8q59q3_meFn2spr3dw&s",
+    "categoría": "Aventura",
+    "nombre": "Los tres mosqueteros",
+    "autor": "Alexandre Dumas",
+    "anio_de_lanzamiento": 1844,
+    "descripción": "Un joven espadachín se une a tres valientes mosqueteros en intrigas y batallas.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Alejandro%20Dumas%20Los%20Tres%20Mosqueteros.pdf"
+  },
+  {
+    "imagen": "https://www.loqueleo.com/co/uploads/2019/07/resized/600_9789589002810.jpg",
+    "categoría": "Terror",
+    "nombre": "Frankenstein",
+    "autor": "Mary Shelley",
+    "anio_de_lanzamiento": 1818,
+    "descripción": "Un científico da vida a una criatura que se vuelve su peor pesadilla.",
+    "pdf": "https://cdn.pruebat.org/recursos/recursos/libros/pdf/Frankenstein.pdf"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyYsFx8fgeDuW_flkLU8Sn_3C12wvByjJ9Gw&s",
+    "categoría": "Romance",
+    "nombre": "Jane Eyre",
+    "autor": "Charlotte Brontë",
+    "anio_de_lanzamiento": 1847,
+    "descripción": "La historia de una institutriz que se enamora de su enigmático empleador.",
+    "pdf": "https://web.seducoahuila.gob.mx/biblioweb/upload/Jane%20Eyre.pdf"
+  },
+  {
+    "imagen": "https://www.loqueleo.com/ar/uploads/2017/07/tapa-la-historia-interminable.jpg",
+    "categoría": "Fantasía",
+    "nombre": "La historia interminable",
+    "autor": "Michael Ende",
+    "anio_de_lanzamiento": 1979,
+    "descripción": "Un niño se sumerge en un libro mágico que lo lleva a un mundo en peligro.",
+    "pdf": "https://cdn.website-editor.net/6ea79b2447e44bbba6087346536e9583/files/uploaded/La%2520Historia%2520Interminable%2520-%2520Michael%2520Ende.pdf"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0fu1DiLxwD34XFhlFpPUa5d_NgH5ibmyF9A&s",
+    "categoría": "Novela",
+    "nombre": "El alquimista",
+    "autor": "Paulo Coelho",
+    "anio_de_lanzamiento": 1988,
+    "descripción": "Un joven pastor emprende un viaje en busca de un tesoro y de su destino.",
+    "pdf": "https://formarse.com.ar/libros/Libros%20para%20descargar%20de%20maestros%20espirituales/El-Alquimista.pdf"
+  },
+  {
+    "imagen": "https://images.cdn2.buscalibre.com/fit-in/360x360/97/82/97822208af909f07ea67963d470b5171.jpg",
+    "categoría": "Novela",
+    "nombre": "Siddhartha",
+    "autor": "Hermann Hesse",
+    "anio_de_lanzamiento": 1922,
+    "descripción": "Un hombre busca la iluminación espiritual en la antigua India.",
+    "pdf": "https://bibliotecadigital.ilce.edu.mx/Colecciones/ObrasClasicas/_docs/Siddhartha.pdf"
+  },
+  {
+    "imagen": "https://images.cdn3.buscalibre.com/fit-in/360x360/05/04/050444687e70b6413edba3cd4a6dac2b.jpg",
+    "categoría": "Misterio",
+    "nombre": "La sombra",
+    "autor": "John Katzenbach",
+    "anio_de_lanzamiento": 2004,
+    "descripción": "Un psicólogo se ve envuelto en una serie de asesinatos inspirados en un viejo libro.",
+    "pdf": "https://uninformados.wordpress.com/wp-content/uploads/2014/05/youblisher-com-107794-john_katzembach_la_sombra.pdf"
+  },
+  {
+    "imagen": "https://images.cdn2.buscalibre.com/fit-in/360x360/ef/96/ef96549900386c9c1316d32331dabb5b.jpg",
+    "categoría": "Drama",
+    "nombre": "La ladrona de libros",
+    "autor": "Markus Zusak",
+    "anio_de_lanzamiento": 2005,
+    "descripción": "La historia de una niña en la Alemania nazi que encuentra consuelo en los libros.",
+    "pdf": "http://www.manuelosses.cl/VU/MARKUS%20ZUSAK%20-%20La%20ladrona%20de%20Libros.pdf"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToB923XExfD17-MM6-RA9gqs7LpnU33ylQvw&s",
+    "categoría": "Novela",
+    "nombre": "Un mundo feliz",
+    "autor": "Aldous Huxley",
+    "anio_de_lanzamiento": 1932,
+    "descripción": "Una sociedad aparentemente perfecta donde la libertad individual está controlada.",
+    "pdf":"https://www.suneo.mx/literatura/subidas/Aldous%20HGuxley%20Un%20mundo%20Feliz.pdf"
+  },
+  {
+    "imagen": "https://images.cdn2.buscalibre.com/fit-in/360x360/8e/22/8e22ea3b9600fff4386c108d438d2f2c.jpg",
+    "categoría": "Terror",
+    "nombre": "Cementerio de animales",
+    "autor": "Stephen King",
+    "anio_de_lanzamiento": 1983,
+    "descripción": "Una familia descubre un cementerio con un oscuro poder para devolver la vida.",
+    "pdf": "https://drive.google.com/file/d/0BwfRkDoGTgtvVEhkSUs2TlQ3ZWs/edit?resourcekey=0-xmj4E4daI1Tck4JVV90Gwg"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK5WhAg2tXvz6iN_UvF9GdA1Sk8qEO-Zx5Ug&s",
+    "categoría": "Aventura",
+    "nombre": "Veinte mil leguas de viaje submarino",
+    "autor": "Julio Verne",
+    "anio_de_lanzamiento": 1870,
+    "descripción": "La travesía del submarino Nautilus y su enigmático capitán Nemo.",
+    "pdf":"https://www.argentina.gob.ar/sites/default/files/20_mil_leguas_de_viaje_submarino-julio_verne.pdf"
+  },
+  {
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiI0wOO80AUQqec_WI1xXOHrRkexIR_8ekUg&s",
+    "categoría": "Ficción histórica",
+    "nombre": "Guerra y paz",
+    "autor": "León Tolstói",
+    "anio_de_lanzamiento": 1869,
+    "descripción": "Una vasta narración sobre la vida rusa durante las guerras napoleónicas, entrelazando drama personal e historia.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Le%C3%B3n%20Tolstoi%20Guerra%20y%20Paz.pdf"
+  },
+  {
+    "imagen": "https://images.cdn2.buscalibre.com/fit-in/360x360/fa/40/fa4017d69fa08b42020d2163230b052d.jpg",
+    "categoría": "Romance",
+    "nombre": "Como agua para chocolate",
+    "autor": "Laura Esquivel",
+    "anio_de_lanzamiento": 1989,
+    "descripción": "Una historia de amor imposible en la que la cocina y las emociones se entrelazan mágicamente.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Laura%20Esquivel%20Como%20agua%20para%20chocolate.pdf"
+  },
+  {
+    "imagen": "https://www.penguinlibros.com/co/1675289/el-nombre-de-la-rosa.jpg",
+    "categoría": "Ficción histórica",
+    "nombre": "En el nombre de la rosa",
+    "autor": "Umberto Eco",
+    "anio_de_lanzamiento": 1980,
+    "descripción": "Un monje franciscano y su aprendiz investigan misteriosos asesinatos en una abadía medieval.",
+    "pdf": "https://www.suneo.mx/literatura/subidas/Umberto%20Eco%20El%20Nombre%20de%20la%20Rosa.pdf"
+  },
+  {
+    "imagen": "https://images.cdn1.buscalibre.com/fit-in/360x360/ff/f7/fff7fc119cd4d553b0185b3c912ebb48.jpg",
+    "categoría": "Romance",
+    "nombre": "After",
+    "autor": "Anna Todd",
+    "anio_de_lanzamiento": 2014,
+    "descripción": "Una intensa y turbulenta historia de amor entre una joven universitaria y un chico rebelde.",
+    "pdf": "https://ietsjb.hol.es/wp-content/uploads/2020/06/AFTER.pdf"
+  },
+  {
+    "imagen": "https://images.cdn2.buscalibre.com/fit-in/360x360/bd/92/bd92d9da60df242e5ccf1a218fe15d38.jpg",
+    "categoría": "Ficción histórica",
+    "nombre": "Memorias de una geisha",
+    "autor": "Arthur Golden",
+    "anio_de_lanzamiento": 1997,
+    "descripción": "La vida de una joven que se convierte en una de las geishas más famosas de Japón.",
+    "pdf": "https://es.scribd.com/document/764792049/Memorias-de-Una-Geisha#page=1&fullscreen=1"
+  },
+  {
+    "imagen": "https://images.cdn3.buscalibre.com/fit-in/360x360/ef/e1/efe107f049754f01a60fe3e6033ef4d6.jpg",
+    "categoría": "Romance",
+    "nombre": "Yo antes de ti",
+    "autor": "Jojo Moyes",
+    "anio_de_lanzamiento": 2012,
+    "descripción": "Una emotiva historia sobre una joven cuidadora y un hombre tetrapléjico que cambian la vida del otro.",
+    "pdf": "https://takemybreathawayblog.wordpress.com/wp-content/uploads/2014/10/jojo-moyes-yo-antes-de-ti.pdf"
+  }
+]

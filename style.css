@@ -1,0 +1,75 @@
+*{
+  font-size: 25px;
+}
+
+body{
+  background-color: #ddd;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  font-family: cursive;
+  display: flex;
+  flex-direction: column;
+}
+
+#filter{
+  text-align: center;
+  padding: 15px;
+  border-radius: 25px;
+  margin: 0;
+  margin: 0 auto;
+  margin-top: 15px;
+  cursor: pointer;
+  border: 2px solid black;
+  background-color: #122d;
+  color: white;
+}
+
+#books-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.book{
+  background-color: #122e;
+  padding: 25px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  cursor: pointer;
+}
+
+.book:hover{
+  background-color: #122f;
+  filter: drop-shadow(0 0 10px black);
+}
+
+.book > h3{
+  font-size: 1.5em;
+  margin: 20px 0;
+  text-align: center;
+  line-height: 40px;
+}
+
+.book > h4{
+  font-size: 0.8em;
+  margin: 5px 0;
+}
+
+.book > p{
+  font-size: 0.8em;
+  margin: 10px 0;
+}
+
+.book__img{
+  border: 3px solid black;
+  width: 100%;
+  height: 300px;
+  max-width: 200px;
+  border-radius: 5px;
+  align-self: center;
+  filter: drop-shadow(10px 10px 0px rgb(192, 186, 186));
+}
